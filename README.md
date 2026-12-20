@@ -11,6 +11,14 @@
 > 關於 2021 年：MAA 在 2021 日曆年沒有舉辦 AMC 8，因此 AMC 8 以 2016 年補足十屆；AMC 10 / 12 的 2021 年 A、B 卷則齊全。
 > 部分題目同時出現於 AMC 10 與 AMC 12 試卷（42 組相同題面），在題庫中按試卷各自保留為獨立紀錄。
 
+## 在線使用
+
+已發佈到 GitHub Pages（公開）：
+
+<https://chunsiuwing.github.io/amc-yanti/>
+
+原始碼：<https://github.com/chunsiuwing/amc-yanti>
+
 ---
 
 ## 快速開始
